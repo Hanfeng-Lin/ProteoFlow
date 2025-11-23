@@ -1,0 +1,8 @@
+pywebview
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+gseapy
+rpy2
